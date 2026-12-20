@@ -1,0 +1,177 @@
+{
+  "ok": true,
+  "generatedAt": "2026-12-20T19:18:13.104Z",
+  "source": {
+    "file": "source/pg1001.txt",
+    "sha256": "10fad2f10aaffec3bfe3fd63266544f7fd5bba576cd5c63afe68e8212849754d",
+    "sha256Matches": true
+  },
+  "claims": {
+    "editorial": true,
+    "assessments": true,
+    "map": true
+  },
+  "standards": {
+    "sourced": true
+  },
+  "strict": true,
+  "counts": {
+    "sections": 34,
+    "units": 4720,
+    "frontMatterLines": 40,
+    "sectionsWithEditorial": 34,
+    "passages": 197,
+    "vocabulary": 392,
+    "contextNotes": 171,
+    "interpretations": 62,
+    "characters": 88,
+    "places": 37,
+    "events": 56,
+    "ideas": 27,
+    "relations": 72,
+    "mapNodes": 90,
+    "questions": 145,
+    "references": 1490,
+    "quotations": 453,
+    "errata": 67,
+    "errataOpen": 0,
+    "authorities": 1,
+    "externalQuotations": 470
+  },
+  "checks": [
+    {
+      "name": "source-hash",
+      "description": "The source file matches the recorded SHA-256.",
+      "passed": true,
+      "examined": 1,
+      "failures": 0
+    },
+    {
+      "name": "source-coverage",
+      "description": "Every non-blank line from the first heading to the end of the body belongs to exactly one section, and each unit rebuilds from the file under its layout’s own rule. Lines before the first heading are the book’s front matter and are counted, not covered.",
+      "passed": true,
+      "examined": 34,
+      "failures": 0
+    },
+    {
+      "name": "division-tree",
+      "description": "Every division holds at least one section, every section’s parent exists, and the children of a division are exactly the sections that name it, in the file’s order and inside its own lines.",
+      "passed": true,
+      "examined": 34,
+      "failures": 0
+    },
+    {
+      "name": "passage-coverage",
+      "description": "The passages of each section cover it completely, in order, without gaps or overlaps.",
+      "passed": true,
+      "examined": 197,
+      "failures": 0
+    },
+    {
+      "name": "references",
+      "description": "Every reference from generated material points at units that exist in the source.",
+      "passed": true,
+      "examined": 1490,
+      "failures": 0
+    },
+    {
+      "name": "quotations",
+      "description": "Every quotation in the editorial material is an exact, character-for-character substring of the units it cites.",
+      "passed": true,
+      "examined": 453,
+      "failures": 0
+    },
+    {
+      "name": "unmarked-quotations",
+      "description": "No editorial text contains quotation marks outside the verified quotation markup, so nothing can pass as a quotation unchecked.",
+      "passed": true,
+      "examined": 6207,
+      "failures": 0
+    },
+    {
+      "name": "vocabulary",
+      "description": "Each glossed term occurs in the unit it is attached to.",
+      "passed": true,
+      "examined": 392,
+      "failures": 0
+    },
+    {
+      "name": "entity-support",
+      "description": "Each character, place, event and idea is anchored in the text: a name or phrase given for it occurs in the units cited, or it is explicitly marked as not named by the source.",
+      "passed": true,
+      "examined": 208,
+      "failures": 0
+    },
+    {
+      "name": "links",
+      "description": "Relations, events and map nodes only point at entities that exist; ids are unique.",
+      "passed": true,
+      "examined": 574,
+      "failures": 0
+    },
+    {
+      "name": "assessments",
+      "description": "Questions have unique ids, their marked answers exist, and each cites the passage that supports it.",
+      "passed": true,
+      "examined": 145,
+      "failures": 0
+    },
+    {
+      "name": "errata",
+      "description": "Every open reader finding points at editorial material that is still there, and every finding no longer open records how it was settled.",
+      "passed": true,
+      "examined": 67,
+      "failures": 0
+    },
+    {
+      "name": "authority-hash",
+      "description": "Every outside source cited by this edition matches the SHA-256 recorded for it.",
+      "passed": true,
+      "examined": 1,
+      "failures": 0
+    },
+    {
+      "name": "external-quotations",
+      "description": "Every quotation from an outside source is an exact substring of the lines it cites, and those lines come from a part of that source which has been proofread.",
+      "passed": true,
+      "examined": 470,
+      "failures": 0
+    },
+    {
+      "name": "sourced-context",
+      "description": "Everything this edition says about the world outside the work quotes a named source: every historical note, every background, every interpretation.",
+      "passed": true,
+      "examined": 273,
+      "failures": 0
+    },
+    {
+      "name": "grounding",
+      "description": "Every piece of editorial prose that makes a claim about the work cites the lines it rests on.",
+      "passed": true,
+      "examined": 96,
+      "failures": 0
+    },
+    {
+      "name": "metadata",
+      "description": "The title, author, translator and year are stated by the source file itself, or quoted from an authority.",
+      "passed": true,
+      "examined": 5,
+      "failures": 0
+    },
+    {
+      "name": "warrants",
+      "description": "Everything a derived atlas claims records how it was arrived at, how much it matters, and how well it is held.",
+      "passed": true,
+      "examined": 280,
+      "failures": 0
+    },
+    {
+      "name": "second-copy",
+      "description": "Where an independent edition has been compared with this work, its record is about this exact file, describes the reading that is here, and claims no more than it found.",
+      "passed": true,
+      "examined": 5,
+      "failures": 0
+    }
+  ],
+  "issues": []
+}
